@@ -39,4 +39,5 @@ Le serveur reçoit les signaux et reconstruit le message, le client envoie les c
 ## 🫐 Auteur
 
 * Océane (ocviller)
+* Piscine de Mars 2025
 * Projet réalisé à 42 Paris, 2025
